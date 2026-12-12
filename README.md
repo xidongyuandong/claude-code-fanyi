@@ -1,5 +1,7 @@
 # Fanyi
 
+**English** | [简体中文](README.zh-CN.md)
+
 A [Claude Code mod](https://code.claude.com/docs/en/plugins/mods/overview) that lets you write to Claude Code in your own language while Claude works in English.
 
 - **Your prompts:** a prompt in your language is translated to English before Claude reads it. Your message row shows what you typed, with the English that was sent dimmed underneath. A prompt that's already in English is sent as typed.
